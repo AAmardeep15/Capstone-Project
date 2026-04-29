@@ -125,7 +125,7 @@ npm run dev
 cd financial-crime-detection/backend
 mvn test
 ```
-Tests cover all 4 fraud detection rules with Mockito.
+Tests cover all 4 fraud detection rules with 
 
 ---
 
